@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login | Mundo dos Tigres</title><link rel="stylesheet" href="style.css"></head><body class="login-page"><a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html#inicio" aria-label="Mundo dos Tigres - página inicial">
+        <span class="brand-mark" aria-hidden="true">🐅</span>
+        <span>MUNDO DOS <strong>TIGRES</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu de navegação</span>
+        <span aria-hidden="true" class="menu-lines">☰</span>
+      </button>
+
+      <nav id="menu-principal" class="main-nav" aria-label="Navegação principal"><a href="index.html">Início</a><a href="index.html#quiz">Quiz</a><a href="login.html" aria-current="page">Login</a></nav>
+
+    </div>
+    <div class="accessibility-bar">
+      <div class="container accessibility-controls" role="group" aria-label="Opções de acessibilidade">
+        <span class="accessibility-label">Acessibilidade</span>
+        <button class="contrast-toggle" type="button" aria-pressed="false">
+          <span aria-hidden="true">◐</span> Alto contraste
+        </button>
+        <div class="text-controls" role="group" aria-label="Tamanho do texto">
+          <span class="text-label">Tamanho do texto:</span>
+          <button type="button" id="font-decrease" aria-label="Diminuir tamanho do texto">A−</button>
+          <button type="button" id="font-reset" aria-label="Restaurar tamanho original do texto">A</button>
+          <button type="button" id="font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+          <output id="font-size-value" aria-live="polite" aria-atomic="true">100%</output>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<main id="conteudo" class="login-main" tabindex="-1"><div class="container login-grid"><section class="login-intro"><p class="eyebrow"> SUA JORNADA COMEÇA AQUI</p><h1>Explore a selva com a gente.</h1><p>Crie seu perfil de explorador e acompanhe os desafios do Mundo dos Tigres.</p><div class="login-benefits"><span>🐾 Aprenda com o quiz adaptativo</span><span>💡 Descubra curiosidades com o TigrIA</span><span>🏆 Acompanhe seu melhor resultado</span></div></section><section class="login-card" aria-labelledby="login-title"><p class="eyebrow">ÁREA DO EXPLORADOR</p><h2 id="login-title">Bem-vindo!</h2><p id="login-subtitle">Entre com seu perfil de demonstração.</p><div id="account-tabs" class="account-tabs"><button type="button" id="tab-login" aria-pressed="true">Entrar</button><button type="button" id="tab-register" aria-pressed="false">Criar perfil</button></div><form id="account-form"><div id="name-field" hidden><label for="display-name">Apelido</label><input id="display-name" maxlength="30" autocomplete="off" placeholder="Ex.: Explorador"></div><label for="username">Usuário fictício</label><input id="username" required minlength="3" maxlength="24" pattern="[A-Za-z0-9_]{3,24}" autocomplete="off" placeholder="explorador01" aria-describedby="user-help"><small id="user-help">3 a 24 letras sem acento, números ou _.</small><label for="password">Senha de demonstração</label><div class="password-row"><input id="password" type="password" required minlength="6" maxlength="64" autocomplete="off" placeholder="Mínimo de 6 caracteres"><button type="button" id="show-password" aria-pressed="false">Mostrar</button></div><button class="account-submit" id="account-submit" type="submit">Entrar</button><p id="account-status" role="status"></p></form><div id="signed-in" hidden><p id="signed-name"></p><p id="best-score"></p><a href="index.html#quiz" class="button button-primary">Ir para o quiz →</a><button type="button" id="logout" class="account-submit">Sair do perfil</button></div><p class="login-disclaimer">Projeto acadêmico: os perfis ficam apenas neste navegador. Não é autenticação de produção. Use dados fictícios e nunca reutilize uma senha real.</p><a class="guest-link" href="index.html">← Continuar como visitante</a></section></div></main><footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html">🐅 Mundo dos Tigres</a><p>Conheça e preserve a vida selvagem.</p></div></footer><script src="script.js"></script><script src="account.js"></script></body></html>

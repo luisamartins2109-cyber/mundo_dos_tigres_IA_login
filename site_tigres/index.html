@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conheça os tigres, seus habitats, características, curiosidades e os desafios para sua conservação.">
+  <title>Mundo dos Tigres | Conheça e proteja</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Mundo dos Tigres - página inicial">
+        <span class="brand-mark" aria-hidden="true">🐅</span>
+        <span>MUNDO DOS <strong>TIGRES</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menu de navegação</span>
+        <span aria-hidden="true" class="menu-lines">☰</span>
+      </button>
+
+      <nav id="menu-principal" class="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#habitat">Habitat</a>
+        <a href="#especies">Espécies</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#conservacao">Conservação</a><a href="#quiz">Quiz</a><a class="login-link" id="account-link" href="login.html">Entrar</a>
+      </nav>
+
+    </div>
+    <div class="accessibility-bar">
+      <div class="container accessibility-controls" role="group" aria-label="Opções de acessibilidade">
+        <span class="accessibility-label">Acessibilidade</span>
+        <button class="contrast-toggle" type="button" aria-pressed="false">
+          <span aria-hidden="true">◐</span> Alto contraste
+        </button>
+        <div class="text-controls" role="group" aria-label="Tamanho do texto">
+          <span class="text-label">Tamanho do texto:</span>
+          <button type="button" id="font-decrease" aria-label="Diminuir tamanho do texto">A−</button>
+          <button type="button" id="font-reset" aria-label="Restaurar tamanho original do texto">A</button>
+          <button type="button" id="font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+          <output id="font-size-value" aria-live="polite" aria-atomic="true">100%</output>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">FORÇA • BELEZA • PRESERVAÇÃO</p>
+        <h1 id="hero-title">O mundo fascinante<br>dos <span>tigres</span></h1>
+        <p class="hero-text">Conheça um dos maiores felinos do planeta e descubra por que proteger os tigres também significa proteger a natureza.</p>
+        <a class="button button-primary" href="#sobre">Explore o universo dos tigres <span aria-hidden="true">→</span></a>
+      </div>
+      
+    </section>
+
+    <section class="intro section" id="sobre" aria-labelledby="sobre-title">
+      <div class="container intro-grid">
+        <div class="intro-image">
+          <img src="imagens/retrato.jpg"
+               alt="Tigre em destaque, com pelagem laranja e listras pretas"
+               loading="lazy">
+          <span class="image-note">Um felino único na natureza</span>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">CONHEÇA O TIGRE</p>
+          <h2 id="sobre-title">Um gigante de listras e personalidade</h2>
+          <p>O tigre (<i>Panthera tigris</i>) é um mamífero carnívoro da família dos felídeos. É reconhecido pela pelagem alaranjada, pelas listras escuras e pelo corpo forte, adaptado para caçar e se movimentar por diferentes ambientes.</p>
+          <p>Na natureza, os padrões de listras funcionam como uma espécie de identificação: cada tigre possui um desenho único, assim como nossas impressões digitais.</p>
+          <div class="fact-strip">
+            <div><strong>Panthera tigris</strong><span>Nome científico</span></div>
+            <div><strong>Ásia</strong><span>Distribuição natural</span></div>
+            <div><strong>Felino</strong><span>Grupo animal</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="habitat section section-soft" id="habitat" aria-labelledby="habitat-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">ONDE VIVEM?</p>
+          <h2 id="habitat-title">Habitats que vão das florestas aos manguezais</h2>
+          <p>Os tigres vivem em diferentes regiões da Ásia. Dependendo da população, podem ser encontrados em florestas tropicais, áreas de vegetação, campos e manguezais.</p>
+        </div>
+        <div class="habitat-cards">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌳</div>
+            <h3>Florestas</h3>
+            <p>Oferecem abrigo, água e oportunidades para encontrar alimento.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌾</div>
+            <h3>Campos e savanas</h3>
+            <p>Ambientes com vegetação aberta, onde os tigres também conseguem se camuflar.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌊</div>
+            <h3>Manguezais</h3>
+            <p>Em algumas regiões, como os Sundarbans (O Sundarbans é uma floresta de manguezal e forma a maior área contínua de mangue do mundo. Fica no delta dos rios Ganges, Bramaputra e Meghna, na Baía de Bengala, entre a Índia e Bangladesh), os tigres ocupam áreas alagadas e costeiras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="species section" id="especies" aria-labelledby="species-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">DIVERSIDADE</p>
+          <h2 id="species-title">Conheça algumas populações de tigres</h2>
+          <p>As populações de tigres apresentam diferenças de tamanho, aparência e adaptação ao ambiente.</p>
+        </div>
+        <div class="species-grid">
+          <article class="species-card">
+            <img src="imagens/floresta.jpg"
+                 alt="Ilustração de um tigre descansando na floresta" loading="lazy">
+            <div class="species-body"><span class="tag">Sul da Ásia</span><h3>Tigre-de-bengala</h3><p>É uma das populações mais conhecidas e ocorre principalmente na Índia, além de outros países da região.</p></div>
+          </article>
+          <article class="species-card">
+            <img src="imagens/rio.jpg"
+                 alt="Ilustração de um tigre atravessando um rio em ambiente nevado" loading="lazy">
+            <div class="species-body"><span class="tag">Extremo Oriente</span><h3>Tigre-siberiano</h3><p>Também chamado de tigre-de-amur, vive em regiões frias do extremo leste da Rússia e áreas próximas.</p></div>
+          </article>
+          <article class="species-card">
+            <img src="imagens/retrato.jpg"
+                 alt="Ilustração em close do rosto de um tigre" loading="lazy">
+            <div class="species-body"><span class="tag">Sudeste Asiático</span><h3>Tigre-da-indochina</h3><p>Está associado a áreas florestais do Sudeste Asiático e enfrenta forte pressão pela perda de habitat.</p></div>
+          </article>
+        </div>
+        <p class="small-note">Imagens ilustrativas. A classificação das subespécies de tigre pode variar conforme os estudos científicos.</p>
+      </div>
+    </section>
+
+    <section class="curiosities section section-dark" id="curiosidades" aria-labelledby="curiosidades-title">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <p class="eyebrow">VOCÊ SABIA?</p>
+          <h2 id="curiosidades-title">Curiosidades sobre os tigres</h2>
+          <p>Pequenos fatos que mostram como esses animais são especiais.</p>
+        </div>
+        <div class="curiosity-grid">
+          <article><span aria-hidden="true">01</span><h3>Listras exclusivas</h3><p>O padrão de listras é diferente em cada indivíduo e também aparece na pele.</p></article>
+          <article><span aria-hidden="true">02</span><h3>Bons nadadores</h3><p>Ao contrário de muitos felinos, tigres costumam nadar e atravessar rios.</p></article>
+          <article><span aria-hidden="true">03</span><h3>Vida geralmente solitária</h3><p>Adultos costumam viver e caçar sozinhos, mantendo territórios próprios.</p></article>
+          <article><span aria-hidden="true">04</span><h3>Predadores importantes</h3><p>Como predadores de topo, ajudam a manter o equilíbrio dos ecossistemas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="conservation section" id="conservacao" aria-labelledby="conservacao-title">
+      <div class="container conservation-grid">
+        <div>
+          <p class="eyebrow">PROTEGER É PRECISO</p>
+          <h2 id="conservacao-title">A sobrevivência dos tigres depende da conservação</h2>
+          <p>As populações de tigres enfrentam ameaças como a perda e fragmentação de habitats, a caça ilegal e a redução de suas presas naturais. A proteção de áreas naturais e o combate ao comércio ilegal são fundamentais para sua sobrevivência.</p>
+          <ul class="check-list">
+            <li>Preservar florestas e corredores ecológicos.</li>
+            <li>Combater a caça e o comércio ilegal de animais.</li>
+            <li>Apoiar projetos sérios de conservação e educação ambiental.</li>
+          </ul>
+        </div>
+        <aside class="action-panel">
+          <span class="panel-icon" aria-hidden="true">🐾</span>
+          <h3>Conhecimento também protege</h3>
+          <p>Compartilhar informações confiáveis é uma forma de incentivar o respeito à vida selvagem.</p>
+          <a href="https://www.worldwildlife.org/species/tiger" target="_blank" rel="noopener noreferrer" class="button button-light">Saiba mais sobre os tigres <span aria-hidden="true">↗</span></a>
+          <span class="external-note">Link externo • WWF</span>
+        </aside>
+      </div>
+    </section>
+
+
+  <section class="section quiz" id="quiz" aria-labelledby="quiz-title">
+    <div class="container">
+      <div class="quiz-heading"><p class="eyebrow">DESAFIO DA SELVA</p><h2 id="quiz-title">Teste seus conhecimentos</h2><p>Explore, responda e aprenda com o TigrIA, seu guia de estudos sobre tigres.</p></div>
+      <div class="quiz-workspace">
+        <article class="quiz-options quiz-game" aria-labelledby="question-title">
+          <div class="quiz-meta"><span id="quiz-level">Nível inicial</span><span id="quiz-count">Pergunta 1 de 5</span></div>
+          <progress id="quiz-progress" max="5" value="0" aria-label="Progresso do quiz"></progress>
+          <p class="quiz-score" id="quiz-score" role="status">0 acertos</p>
+          <h3 id="question-title" tabindex="-1">Carregando desafio…</h3>
+          <div id="quiz-answers" role="group" aria-labelledby="question-title"></div>
+          <p id="quiz-feedback" role="status">Escolha uma resposta.</p>
+          <div class="quiz-actions"><button type="button" id="next-question" hidden>Próxima pergunta →</button><button type="button" id="reset-quiz">Reiniciar quiz</button></div>
+          <div id="quiz-summary" hidden></div>
+        </article>
+        <aside class="tigria" aria-labelledby="tigria-title">
+          <div class="tigria-header"><span class="tigria-avatar" aria-hidden="true">🐯</span><div><h3 id="tigria-title">TigrIA <span>• Tutor do quiz</span></h3><p id="ai-mode" role="status">Assistente local • funciona sem internet</p></div></div>
+          <div id="chat-log" class="chat-log" role="log" aria-label="Conversa com TigrIA" aria-live="polite" tabindex="0"></div>
+          <div class="chat-tools" aria-label="Ações do tutor"><button type="button" data-chat="hint">💡 Quero uma dica</button><button type="button" data-chat="explain">Entender resposta</button><button type="button" data-chat="review">Meu desempenho</button></div>
+          <form id="chat-form" class="chat-form"><label for="chat-input">Pergunte sobre os tigres</label><div class="chat-input-row"><input id="chat-input" maxlength="240" placeholder="Ex.: Onde vivem os tigres?" required autocomplete="off"><button type="submit">Enviar</button></div></form>
+          <p class="ai-note">Respostas locais por busca de similaridade na base educativa. O modo generativo opcional usa um modelo instalado no computador. Não envie dados pessoais.</p>
+          <button class="ai-switch" type="button" id="ai-toggle" aria-pressed="false">Ativar IA generativa (opcional)</button>
+        </aside>
+      </div>
+    </div>
+  </section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio"><span aria-hidden="true">🐅</span><span>MUNDO DOS <strong>TIGRES</strong></span></a>
+      <p>Explore, conheça e preserve a vida selvagem.</p>
+      <a class="back-top" href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="knowledge.js"></script>
+  <script src="quiz.js"></script>
+  <script src="account.js"></script>
+</body>
+</html>
